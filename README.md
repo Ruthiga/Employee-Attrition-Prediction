@@ -1,5 +1,4 @@
-# Employee-Attrition-Prediction
-Employee Attrition Prediction using Python and Machine Learning.
+
 # Employee Attrition Prediction Using Machine Learning
 
 ## Project Overview
@@ -32,7 +31,7 @@ This project predicts whether an employee is likely to stay in or leave a compan
 To analyse employee data and predict employee attrition using Machine Learning.
 
 ## Platform
-Google Colab
+Google Collab
 
 ## Conclusion
 This project provides practical experience in Python, Data Analytics and Machine Learning.
